@@ -22,3 +22,4 @@ jobs:
           body_path: CHANGELOG.md
           files: |
             dist/cv-en.min.pdf
+            dist/cv-fr.min.pdf
