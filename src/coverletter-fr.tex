@@ -1,0 +1,70 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% Lettre de motivation (FR) — MyUnisoft Back End Developer Node.js
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+\documentclass[11pt, a4paper]{src/cv-template}
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\photo[circle,noedge,left]{./assets/profile-2.png}
+\name{Mohamed}{IDRISSI}
+\position{Service Architect{\enskip\cdotp\enskip}Fullstack Javascript Developer}
+\address{Rabat. Morocco}
+
+\mobile{(+212) 66-0011-273}
+\email{midrissi.pro@gmail.com}
+\homepage{www.gnu.ma}
+\github{midrissi}
+\linkedin{idrissi-mohamed}
+\gitlab{moidrissi}
+\stackoverflow{6126568}{mohamed-idrissi}
+\twitter{mohamed\_idrissi}
+\skype{m.idrissi3}
+\quote{``The way to get started is to quit talking and begin doing." -Walt Disney}
+
+%-------------------------------------------------------------------------------
+%	LETTER INFORMATION (FR)
+%-------------------------------------------------------------------------------
+\recipient
+  {Équipe Recrutement}
+  {MyUnisoft\\Product and Tech · Rabat}
+\letterdate{\today}
+\lettertitle{Candidature — Back End Developer Node.js (H/F)}
+\letteropening{Madame, Monsieur,}
+\letterclosing{Cordialement,}
+\letterenclosure[Ci-joint]{Curriculum Vitae}
+
+%-------------------------------------------------------------------------------
+\begin{document}
+\makecvheader[R]
+\makecvfooter{\today}{Mohamed IDRISSI~~~·~~~Lettre de motivation}{}
+\makelettertitle
+
+%-------------------------------------------------------------------------------
+%	LETTER CONTENT (FR)
+%-------------------------------------------------------------------------------
+\begin{cvletter}
+
+\lettersection{Profil}
+Tech lead et développeur fullstack JavaScript, j'ai plus de dix ans d'expérience dans la conception et la livraison de solutions web et mobiles. Je suis à l'aise en architecture back-end, Node.js, APIs (REST et GraphQL), bases de données, CI/CD et outils développeur, et j'aime construire des systèmes robustes et scalables tout en aidant les équipes à livrer un logiciel de qualité.
+
+\lettersection{Pourquoi MyUnisoft ?}
+La mission de MyUnisoft — transformer l'expertise-comptable grâce à une plateforme collaborative et intelligente pour les cabinets et les TPE/PME — rejoint ce qui m'anime : des produits qui simplifient les processus complexes et améliorent le travail en équipe. Je suis attiré par votre écosystème (comptabilité, portail collaboratif, facturation électronique, automatisation) et par l'idée d'évoluer dans une organisation Produit \& Tech structurée, proche des utilisateurs et en amélioration continue. Basé à Rabat, je suis également très intéressé par votre rythme hybride et votre culture de l'innovation et du collectif.
+
+\lettersection{Ma contribution}
+J'apporte une expérience concrète en Node.js (Express, NestJS), en conception et maintenance d'APIs REST et GraphQL, et en bases SQL et NoSQL. Je suis habitué à traiter la sécurité (authentification, JWT, OAuth2), la scalabilité et la maintenabilité, et à participer aux choix d'architecture, aux revues de code et aux spécifications techniques. Je privilégie les tests automatisés (unitaires, d'intégration) et la CI/CD, et collabore régulièrement avec le front-end, le produit et la DevOps. Je serais ravi d'échanger sur la façon dont je peux contribuer à votre stack back-end et à votre équipe à Rabat.
+
+\end{cvletter}
+
+\makeletterclosing
+\end{document}

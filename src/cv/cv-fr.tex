@@ -1,0 +1,64 @@
+%!TEX TS-program = xelatex
+%!TEX encoding = UTF-8 Unicode
+% CV LaTeX Template for CV/Resume (French)
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+%
+
+%-------------------------------------------------------------------------------
+% CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{src/cv-template}
+
+\geometry{left=1.4cm, top=.8cm, right=1.4cm, bottom=1.8cm, footskip=.5cm}
+\fontdir[fonts/]
+\colorlet{awesome}{awesome-red}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\photo[circle,noedge,left]{./assets/profile-2.png}
+\qr{./assets/homepage-qr.pdf}
+\name{Mohamed}{IDRISSI}
+\position{Tech lead{\enskip\cdotp\enskip}D\'eveloppeur fullstack JavaScript}
+\address{Rabat, Maroc}
+
+\mobile{(+212) 66-0011-273}
+\email{midrissi.pro@gmail.com}
+\homepage{idrissi.gnu.ma}
+
+\github{midrissi}
+\linkedin{idrissi-mohamed}
+\gitlab{moidrissi}
+\stackoverflow{6126568}{mohamed-idrissi}
+\twitter{mohamed\_idrissi}
+\skype{m.idrissi3}
+
+\quote{``The way to get started is to quit talking and begin doing.'' --- Walt Disney}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader
+
+\makecvfooter
+  {\today}
+  {Mohamed IDRISSI~~~·~~~Curriculum Vitae}
+  {\thepage}
+
+
+%-------------------------------------------------------------------------------
+%	CV CONTENT (FR)
+%-------------------------------------------------------------------------------
+
+\input{src/cv-sections/fr/education.tex}
+\input{src/cv-sections/fr/experience.tex}
+\input{src/cv-sections/fr/skills.tex}
+
+%-------------------------------------------------------------------------------
+\end{document}
